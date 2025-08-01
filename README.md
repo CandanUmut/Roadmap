@@ -1,4 +1,5 @@
 # Roadmap
+Bismillahirrahmanirrahim
 Türkiyeye dönüşün planı 
 # Umut Candan - 2025-2026 Stratejik Yol Haritası
 
